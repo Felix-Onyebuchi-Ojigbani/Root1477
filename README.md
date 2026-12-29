@@ -1,4 +1,4 @@
-![Felix Onyebuchi Ojigbani - Linux System Administrator](https://raw.githubusercontent.com/Root1477/felixojigbani/main/assets/github-banner.png)
+![Felix Onyebuchi Ojigbani - Linux System Administrator](https://raw.githubusercontent.com/Root1477/felixojigbani/main/banner.png)
 
 ![Linux](https://img.shields.io/badge/Linux-System_Administration-FCC624?logo=linux&logoColor=black)
 ![Apache](https://img.shields.io/badge/Apache-Web_Server-D22128?logo=apache&logoColor=white)
