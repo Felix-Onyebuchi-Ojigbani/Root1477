@@ -1,5 +1,10 @@
 # Felix Onyebuchi Ojigbani
-
+![Red Hat](https://img.shields.io/badge/Red_Hat-Linux-EE0000?logo=redhat&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-System_Administration-FCC624?logo=linux&logoColor=black)
+![Apache](https://img.shields.io/badge/Apache-Web_Server-D22128?logo=apache&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?logo=php&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-Database-003B57?logo=sqlite&logoColor=white)
+![VMware](https://img.shields.io/badge/VMware-Virtualisation-607078)
 ### Linux / Red Hat System Administrator | Server Administration | Infrastructure
 
 Welcome to my GitHub profile!
