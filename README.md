@@ -1,4 +1,4 @@
-![Felix Onyebuchi Ojigbani - Linux System Administrator](https://raw.githubusercontent.com/Root1477/felixojigbani/main/assets/github-banner.png)![Red Hat](https://img.shields.io/badge/Red_Hat-Linux-EE0000?logo=redhat&logoColor=white)
+![Felix Onyebuchi Ojigbani - Linux System Administrator](https://raw.githubusercontent.com/Root1477/felixojigbani/main/assets/github-banner.png)
 ![Linux](https://img.shields.io/badge/Linux-System_Administration-FCC624?logo=linux&logoColor=black)
 ![Apache](https://img.shields.io/badge/Apache-Web_Server-D22128?logo=apache&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-8.2-777BB4?logo=php&logoColor=white)
